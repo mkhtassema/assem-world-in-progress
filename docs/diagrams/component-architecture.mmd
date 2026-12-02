@@ -1,0 +1,17 @@
+flowchart LR
+  subgraph Browser["Visitor's browser (static files only)"]
+    direction TB
+    main["main.tsx"] --> App["App.tsx: router, title, description"]
+    App --> LP["LanguageProvider (en, ru, kz)"]
+    App --> Pages["pages/*: About, Exploration, Projects, Journey, Beyond, Connect"]
+    App --> Shell["Header, Menu, Controls, Entry, FallbackMap"]
+    App --> World["experience/World (3D, lazy loaded)"]
+    LP --> Content["content/{en,ru,kz}/index.ts typed by types.ts"]
+    Pages --> Content
+    Pages --> Shared["content/shared.ts: ids, dates, links"]
+    Shell --> Config["config/site.ts: links, rooms"]
+    LP --> Storage["utils/storage.ts (safe wrapper)"]
+    Storage --> LS[("localStorage: assem.lang, assem.theme<br/>sessionStorage: assem.entered")]
+  end
+  Host["Apache host (InfinityFree)<br/>.htaccess: rewrite, CSP, headers, HTTPS"] -->|HTML, JS, CSS, fonts| Browser
+  Browser -.->|"outbound links only on click"| Ext["LinkedIn, GitHub"]

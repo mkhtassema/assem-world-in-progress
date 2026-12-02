@@ -1,0 +1,13 @@
+flowchart TD
+  E["/entry<br/>Entrance + language"] --> H["/<br/>Home: introduction, language, guided walk"]
+  H --> X["/explore<br/>3D world or map of rooms"]
+  H --> A["/about<br/>The Threshold"]
+  H --> EX["/exploration<br/>The Armillary"]
+  H --> P["/projects<br/>The Construction"]
+  H --> J["/journey<br/>The Stair"]
+  H --> B["/beyond<br/>The Far Moon"]
+  H --> C["/connect<br/>Contact + privacy"]
+  P --> PD["/projects/filmspace<br/>Project detail"]
+  X -.->|every room| A
+  M(["Menu on every page"]) -.-> H
+  N["any other address<br/>404 page with link home"] -.-> H

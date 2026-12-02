@@ -1,0 +1,25 @@
+classDiagram
+  class Content {
+    ui: UiTexts
+    home: HomeTexts
+    rooms: Record~RoomId, RoomTexts~
+    about: AboutTexts
+    exploration: ExplorationTexts
+    projects: ProjectsTexts
+    journey: JourneyTexts
+    beyond: BeyondTexts
+    connect: ConnectTexts
+    notFound: NotFoundTexts
+  }
+  class UiTexts { siteName; description; skip; language; menu ... }
+  class ConnectTexts { closing; linkedin; github; privacyTitle; privacy }
+  class SiteConfig { name; contact; socials }
+  class ProjectMeta { id: ProjectId; technologies; github; demo }
+  class JourneyMeta { id: JourneyId; type; date; url }
+  class LanguageContext { lang: Lang; t: Content; setLang() }
+  Content *-- UiTexts
+  Content *-- ConnectTexts
+  LanguageContext o-- Content : en, ru, kz
+  ProjectMeta ..> Content : id selects text in projects.items
+  JourneyMeta ..> Content : id selects text in journey.items
+  SiteConfig ..> ConnectTexts : empty values are hidden

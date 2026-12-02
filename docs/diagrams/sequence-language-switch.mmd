@@ -1,0 +1,16 @@
+sequenceDiagram
+  actor V as Visitor
+  participant UI as LanguageSwitcher
+  participant L as LanguageContext
+  participant D as Browser document
+  participant S as storage.ts (localStorage)
+  V->>UI: presses "KZ"
+  UI->>L: setLang("kz")
+  L->>D: remove ?lang= from the address (history.replaceState)
+  L->>D: add class lang-switching (short fade)
+  L->>L: after 170 ms set state lang = kz
+  L->>D: html lang = "kk"
+  L->>S: set assem.lang = kz (errors ignored)
+  L-->>UI: new dictionary kz (Content)
+  UI-->>V: every text, title and description now in Kazakh, same page
+  Note over V,S: Next visit: ?lang=, else assem.lang, else "en"
