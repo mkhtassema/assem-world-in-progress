@@ -1,0 +1,34 @@
+I built your website, **ASSEM: A World in Progress**, with all the sections from 00 to 07 in English, Russian and Kazakh. I published a [private preview](https://claude.ai/artifact/9eTSBmd33rim7jXNEy4huK), and the full source code is in `assem-source.zip`.
+
+## The design
+It's a floating museum that's still being built: each sculpture is part solid stone, part drafted outline. Missing personal details appear as dashed "unbuilt" slots, so you can see what's left to fill in.
+
+A giant unfinished "A" stands in the centre, with a sculpture for each of sections 02–07 around it. The camera flies between them as you change pages. You can browse by exploring in 3D, scrolling through a guided walk, using the menu or opening a page's address directly.
+
+For a hidden surprise, type `assem` or tap the central "A" five times quickly.
+
+## Testing
+I tested in headless Chromium, with 3D rendered in software.
+
+| Check | Result |
+|---|---|
+| Navigation, direct addresses, back/forward, language, theme, project pages, 3D clicks and fallback map | All 48 automated checks passed, with no console errors or warnings in that run. These include sideways-overflow checks at five screen sizes in all three languages, using the fallback map instead of 3D. |
+| Automated accessibility audit | No violations in the final run, in light and dark, using the fallback map. This doesn't replace testing with a screen reader. |
+| Pinch-to-zoom (simulated) and loss of 3D mid-visit | Both worked. |
+| Clean install and build from the zip | The build succeeded. |
+
+I also reviewed screenshots and fixed layout and lighting problems. **I haven't tested on a real phone, Safari or Firefox, or measured frame rate.** Check those before launch. The main script is about 102 KB compressed; the 3D code loads separately at about 242 KB.
+
+## Changes from your brief
+- **Fonts:** Instrument Serif and Space Mono can't display Russian or Kazakh, and the Manrope package lacks several Kazakh letters. Your fonts stay where they work. Cyrillic headlines use Cormorant Garamond, Cyrillic labels use IBM Plex Mono, and Kazakh body text uses Onest.
+- **Libraries:** I left out GSAP, Framer Motion and Drei because the animations didn't need them.
+- **3D assets:** The shapes are generated in code, so there are no model or texture files to download.
+- **Preview addresses:** The preview uses a different address style, and links to individual pages may not work when shared from it. The source defaults to clean addresses such as `/about`; the README covers hosting setup. I tested the preview version locally, not inside the published page.
+
+## Before you publish it
+1. **Add your details.** Contact links go in `src/config/site.ts`, and text is in `src/content/`. Replace anything in `[[double brackets]]`, in all three languages. Dates, technologies, project links and cover images go in `src/content/shared.ts`.
+2. **Check the translations.** I wrote the Russian and Kazakh text, so ask a fluent speaker to review it, especially the Kazakh.
+3. **Confirm your name.** I used **Асем** in Russian and **Әсем** in Kazakh.
+4. **Review the draft wording.** I invented no biography, dates or credentials. I did write section descriptions, some in your voice, and based the five value headings on your brief. Keep only what sounds like you.
+
+A good next step is to send me your short bio and one real project. I can add them in all three languages, so you can see how the site looks with your own content.

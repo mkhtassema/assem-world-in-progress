@@ -1,0 +1,539 @@
+MASTER PROMPT — BUILD ASSEM: A WORLD IN PROGRESS
+
+You are acting as a senior creative developer, senior frontend engineer, 3D web experience designer, UI/UX designer, and digital art director.
+
+Your task is to design and build a complete, production-quality personal website from scratch.
+
+Do not create a generic portfolio template. Create a distinctive, immersive, visually sophisticated digital experience.
+
+The website belongs to Assem and its working title is:
+
+ASSEM — A WORLD IN PROGRESS
+
+1. CORE CONCEPT
+
+The website should feel like entering a personal digital universe.
+
+Its creative direction combines three environments:
+
+* Digital Museum
+* Floating Universe
+* Abstract Dimension
+
+These should feel like one coherent world, not three unrelated design styles.
+
+The experience should communicate curiosity, independence, creativity, ambition, openness, and continuous personal development.
+
+The website is not exclusively a developer portfolio or CV. It is a personal digital space that introduces its owner through ideas, interests, experiences, projects, and possibilities.
+
+Main creative statement:
+
+“A curious mind. An independent spirit. A world of possibilities.”
+
+The site should feel premium, artistic, intelligent, experimental, immersive, and memorable.
+
+2. VISUAL ART DIRECTION
+
+Avoid:
+
+* Generic portfolio templates.
+* Typical AI-generated website aesthetics.
+* Purple and blue gradient backgrounds.
+* Excessive glassmorphism.
+* Generic cards everywhere.
+* Overused glowing neon effects.
+* Corporate dashboard layouts.
+* Unnecessary visual clutter.
+* Repetitive animations without purpose.
+
+Color palette:
+
+* Warm ivory: #F4F1EB
+* Deep charcoal: #20201E
+* Soft stone: #C8C1B5
+* Muted sage: #A7B0A1
+* Silver grey: #B9B9B4
+
+Typography:
+
+* Instrument Serif for expressive headlines.
+* Manrope for body text and interface elements.
+* Space Mono for technical labels, metadata, and small details.
+
+Use large editorial typography, generous negative space, asymmetrical compositions, carefully layered elements, architectural forms, subtle textures, and sophisticated transitions.
+
+The visual experience should look art-directed rather than assembled from ready-made components.
+
+3. THE MAIN 3D WORLD
+
+The central feature should be an interactive 3D environment.
+
+Imagine a surreal architectural museum in a floating universe.
+
+Include:
+
+* Floating geometric sculptures.
+* Abstract architectural structures.
+* Floating islands or platforms.
+* Sculptural objects representing different website sections.
+* Subtle environmental lighting.
+* Depth, shadows, and spatial relationships.
+* Smooth camera movement.
+* Interactive objects with hover and click responses.
+
+Each major object should lead to a different section of the website.
+
+The environment must be visually impressive but remain usable.
+
+Do not make the entire website dependent on 3D rendering. Every section must also have accessible conventional navigation and direct URLs.
+
+Provide graceful fallbacks if WebGL or 3D rendering is unavailable.
+
+4. WEBSITE STRUCTURE
+
+Build the following sections:
+
+00 — ENTRY
+
+Create a sophisticated entrance experience.
+
+Include:
+
+* ASSEM logo.
+* A minimal animated 3D sculpture or abstract visual.
+* “A WORLD IN PROGRESS”.
+* An “ENTER MY WORLD” interaction.
+* A short, elegant loading animation.
+
+Do not make loading unnecessarily long.
+
+01 — HOME
+
+The first screen must create a strong impression within five seconds.
+
+Include:
+
+* Large ASSEM typography.
+* “A World in Progress”.
+* An abstract 3D environment.
+* A short introduction.
+* A clear invitation to explore.
+
+Suggested introduction:
+
+“I’m Assem. This is a space where ideas, experiences, interests and possibilities come together.”
+
+This text is temporary and must be easy to edit.
+
+02 — ABOUT
+
+Create an editorial storytelling section.
+
+Include:
+
+* Introduction.
+* Personal philosophy.
+* Values.
+* Background.
+* Education.
+
+Do not invent achievements, dates, personal stories, or credentials.
+
+Use editable placeholders where personal information is missing.
+
+03 — EXPLORATION
+
+A visually interesting section showing interests, areas of learning, and skills.
+
+Potential categories:
+
+* Technology
+* Information Systems
+* Creative Thinking
+* Learning and Languages
+* Problem Solving
+
+Use elegant interactive visual elements rather than a generic list of skill bars.
+
+Do not claim expertise in technologies or skills without verified information.
+
+04 — PROJECTS
+
+Build a detailed project showcase.
+
+Each project should support:
+
+* Project title.
+* Description.
+* Cover image or visual.
+* Problem.
+* Concept.
+* Personal role.
+* Technologies.
+* Development process.
+* Results.
+* Lessons learned.
+* GitHub link.
+* Live demo link.
+
+Use clearly marked placeholders until real project details are provided.
+
+Make each project open into a detailed case-study page or view.
+
+05 — JOURNEY
+
+Create an interactive timeline.
+
+It should support:
+
+* Education.
+* Professional experiences.
+* Projects.
+* Courses.
+* Certificates.
+* Personal milestones.
+
+Use editable data structures. Do not fabricate dates or experiences.
+
+06 — BEYOND
+
+A section for interests and experiences outside professional work.
+
+Potential topics:
+
+* Languages.
+* Travel.
+* Cultures.
+* Personal interests.
+* Learning.
+* Creativity.
+
+Use placeholders until the owner provides the content.
+
+07 — CONNECT
+
+Create an elegant final section.
+
+Include:
+
+* A memorable closing statement.
+* Email contact.
+* LinkedIn.
+* GitHub.
+* Other social links.
+
+Use placeholders for unknown contact information. Never invent real links or addresses.
+
+5. NAVIGATION
+
+Create a hybrid navigation system.
+
+The visitor should be able to:
+
+1. Freely explore the 3D world.
+2. Navigate through scroll-based storytelling.
+3. Use a conventional menu.
+4. Open sections directly through URLs.
+
+Include:
+
+* ASSEM logo.
+* Explore.
+* Section navigation.
+* Language switcher.
+* Light/dark mode.
+* Menu interaction.
+
+Add a custom cursor for desktop if it improves the experience.
+
+Do not make navigation dependent on hover.
+
+6. MULTILINGUAL SUPPORT
+
+Implement complete language switching:
+
+* English (EN)
+* Russian (RU)
+* Kazakh (KZ)
+
+All interface elements, navigation labels, buttons, headings, and content must have translations.
+
+Do not merely translate the main page while leaving other sections in one language.
+
+Use a centralized translation system with separate content files.
+
+Changing the language should update the entire website without reloading the page.
+
+Preserve the selected language during navigation.
+
+English can be the initial default language.
+
+7. DARK AND LIGHT MODES
+
+Create two carefully designed themes.
+
+Light:
+
+* Warm ivory.
+* Stone.
+* Charcoal typography.
+* Soft natural shadows.
+
+Dark:
+
+* Deep charcoal.
+* Muted grey.
+* Subtle silver details.
+* Carefully controlled contrast.
+
+Theme changes should transition smoothly.
+
+8. MOBILE EXPERIENCE
+
+Mobile is equally important.
+
+Do not simply turn the desktop design into a long list of ordinary cards.
+
+Preserve the essential immersive experience:
+
+* 3D objects.
+* Spatial composition.
+* Distinctive typography.
+* Smooth transitions.
+* Interactive navigation.
+
+Adapt controls for touch.
+Do not rely on hover.
+Optimize 3D models, rendering quality, textures, and effects for mobile devices.
+
+Support portrait and landscape orientations.
+
+The mobile version must remain visually distinctive.
+
+9. ANIMATIONS AND INTERACTIONS
+
+Use animations purposefully.
+
+Potential interactions:
+
+* Objects reacting to cursor movement.
+* Smooth camera transitions.
+* Floating sculptures.
+* Scroll-triggered animations.
+* Section transitions.
+* Interactive timeline.
+* Project reveal animations.
+* Language-switch transitions.
+* Custom cursor effects.
+* Small hidden surprises and easter eggs.
+
+Animations must feel smooth and intentional.
+
+Respect prefers-reduced-motion.
+
+Avoid excessive motion that interferes with reading or usability.
+
+10. TECHNICAL STACK
+
+Preferred stack:
+
+* React
+* TypeScript
+* Vite
+* Three.js
+* React Three Fiber
+* Drei
+* GSAP
+* Framer Motion
+* CSS Modules or a well-organized Tailwind setup
+
+Choose libraries according to actual requirements. Do not install unnecessary dependencies.
+
+Use reusable components, clean architecture, readable code, and centralized configuration.
+
+Suggested organization:
+
+src/
+components/
+experience/
+sections/
+pages/
+content/
+en/
+ru/
+kz/
+hooks/
+styles/
+utils/
+assets/
+
+public/
+models/
+textures/
+fonts/
+images/
+
+You may improve this structure when justified.
+
+11. CONTENT MANAGEMENT
+
+Personal information will be added later.
+
+Therefore:
+
+* Do not stop development to ask for biography details.
+* Do not invent personal facts.
+* Use clearly identified editable placeholders.
+* Store content separately from UI components.
+* Make it easy to add new projects and timeline entries.
+* Make language translations easy to update.
+* Keep all personal links and contact details configurable.
+
+The owner should be able to replace placeholder text without redesigning the website.
+
+12. FUNCTIONAL REQUIREMENTS
+
+Everything that looks interactive must work.
+
+Verify:
+
+* All navigation links.
+* All buttons.
+* All section transitions.
+* Language switching.
+* Theme switching.
+* Project details.
+* Direct page URLs.
+* Browser back and forward navigation.
+* Responsive layouts.
+* Touch interactions.
+* Keyboard accessibility.
+* External links.
+* Contact actions.
+
+Avoid dead buttons and decorative controls that appear functional but do nothing.
+
+13. PERFORMANCE AND QUALITY
+
+Optimize:
+
+* 3D models.
+* Textures.
+* Images.
+* Animations.
+* Rendering.
+* Loading behavior.
+
+Use lazy loading where appropriate.
+
+Avoid unnecessary re-renders.
+
+Ensure the site works on modern desktop and mobile browsers.
+
+Check:
+
+* Console errors.
+* TypeScript errors.
+* Broken imports.
+* Missing assets.
+* Layout overflow.
+* Accessibility issues.
+* Performance problems.
+* Broken navigation.
+
+14. DEVELOPMENT WORKFLOW
+
+Work in the following order:
+
+PHASE 1 — Foundation
+
+* Initialize the project.
+* Set up React, TypeScript, and Vite.
+* Configure the architecture.
+* Install necessary dependencies.
+* Establish global styles, fonts, and color tokens.
+
+PHASE 2 — Visual system
+
+* Create the design system.
+* Build navigation.
+* Build loading and entry screens.
+* Establish page transitions.
+
+PHASE 3 — 3D experience
+
+* Create the main environment.
+* Build the interactive objects.
+* Implement camera behavior.
+* Connect objects to website sections.
+
+PHASE 4 — Content sections
+
+* Implement all seven main sections.
+* Create reusable layouts and components.
+* Add editable placeholder content.
+* Add multilingual support.
+
+PHASE 5 — Interaction
+
+* Implement animations.
+* Implement light/dark themes.
+* Add interactive elements.
+* Ensure conventional navigation works.
+
+PHASE 6 — Responsive optimization
+
+* Refine desktop.
+* Build the mobile experience.
+* Optimize 3D rendering and touch interactions.
+
+PHASE 7 — Testing
+
+* Run the project.
+* Test all major interactions.
+* Fix errors.
+* Verify all routes.
+* Check mobile layouts.
+
+15. CREATIVE EXPECTATIONS
+
+Do not interpret this brief in the most obvious or generic way.
+
+Make thoughtful creative decisions.
+
+The result should feel like a custom-designed digital experience created by a talented creative studio.
+
+Pay particular attention to:
+
+* Composition.
+* Typography.
+* Depth.
+* Transitions.
+* Visual storytelling.
+* Originality.
+* Consistency.
+* Details.
+
+Do not sacrifice usability for visual effects.
+
+Do not sacrifice visual identity for simplicity.
+
+The goal is to create something that makes visitors think:
+
+“This doesn’t look like an ordinary personal website.”
+
+16. FINAL INSTRUCTION
+
+Start building the project from scratch.
+
+Do not only provide a plan, wireframe, or explanation.
+
+Actually implement the website and run it.
+
+If something is technically impossible in the current environment, explain the limitation and implement the best practical alternative.
+
+Make independent design decisions where details are unspecified.
+
+Prioritize a complete, coherent, functional experience over a partially finished collection of impressive visual effects.
+
+The final result should be ready for the owner to gradually personalize with real information later.

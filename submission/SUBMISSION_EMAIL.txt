@@ -1,0 +1,19 @@
+TO:       kibo.kz.contact.01@gmail.com        (exactly this address; do NOT send to z.aldamuratov@kbtu.kz, not even in cc)
+SUBJECT:  Software Engineering - TSIS #01 - Surname Name      (replace Surname Name with yours, keep the format exactly)
+DEADLINE: 6 December 2026, 23:59:59. Wrong format = rejected, no resubmission.
+
+ATTACH (exact names):
+  01_Report.pdf
+  02_Source.zip     (or put a repository link in 02_Source_Link.txt)
+  03_AI_Evidence.pdf
+  04_Demo.txt
+
+BODY:
+Hello,
+Please find my TSIS #01 submission: report, source code, AI evidence and demo information.
+Public URL: <your URL>
+Repository: <your GitHub URL>
+Best regards,
+<Name Surname>
+
+BEFORE SENDING CHECK: all four files open; Demo.txt has real URL and commit id; no passwords anywhere; subject line copied exactly.

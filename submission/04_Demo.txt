@@ -1,0 +1,21 @@
+ASSEM: A World in Progress - Demo information (TSIS #01)
+
+Public URL (HTTPS): <FILL IN after deployment, e.g. https://yourstudentid.freedev.app>
+Final commit id:    <FILL IN: output of  git rev-parse --short v1.0.0>
+Release tag:        v1.0.0
+Deployed on:        <FILL IN date and time>
+Repository:         <FILL IN public GitHub URL>
+
+Test credentials:   None. The site has no login, accounts or forms.
+
+Languages:          English, Russian, Kazakh (buttons EN / RU / KZ, also on the first screen)
+
+Known limitations:
+1. Not yet tested on a real phone, Safari, Firefox or with a screen reader; automated tests used Chromium and phone emulation.
+2. Russian and Kazakh text was drafted with AI and still needs review by a fluent speaker.
+3. Previous high school and achievements are not shown (owner's decision).
+4. Completed subjects are listed by name only; the internship has no dates.
+5. The 3D scene may be heavy on very old devices; a plain list of rooms is shown when 3D fails.
+6. Free hosting may ignore some .htaccess security headers.
+
+No passwords, tokens or private data are included in this file.
