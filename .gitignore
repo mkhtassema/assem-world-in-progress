@@ -6,3 +6,4 @@ dist-preview
 .env.*
 __pycache__
 *.pyc
+submission/02_Source.zip

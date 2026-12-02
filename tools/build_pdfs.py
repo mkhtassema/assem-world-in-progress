@@ -137,7 +137,7 @@ tests/run_all.py       21 automated tests          docs/   documentation
     parts.append("<h2>6.2 Manual test with another person</h2>" + todo('after the test, copy the table from docs/05_TEST_PLAN.md (M-02) with real results here. The brief requires at least one manual test with another person.'))
 
     parts.append("<h1>7. Security review (summary)</h1>" + md("""
-See the full table in section 6.1. In short: no forms or user input (only fixed URL parameters), no `innerHTML`/`eval`, strict Content-Security-Policy (`script-src 'self'`), security headers, https-only outside links with `noopener noreferrer`, no secrets in the repository, no third-party requests, 0 known vulnerabilities, graceful failure without WebGL and with blocked storage, source backup by Git and zip. **Open items:** verify HTTPS and headers on the real host; check the linked FilmSpace repository for secrets.
+See the full table in section 6.1. In short: no forms or user input (only fixed URL parameters), no `innerHTML`/`eval`, strict Content-Security-Policy (`script-src 'self'`), security headers, https-only outside links with `noopener noreferrer`, no secrets in the repository, no third-party requests, 0 known vulnerabilities, graceful failure without WebGL and with blocked storage, source backup by Git and zip. **Open items:** verify HTTPS and headers on the real host. The linked FilmSpace repository was checked: it has learning-level settings and a test database; the owner decided to keep it public (see limitations).
 """))
     parts.append("<h1>8. AI use and review</h1>" + md(read('06_AI_USE.md').split('\n', 1)[1].replace('\n## ', '\n## 8.')) + "<p>The complete exchanges are in <b>03_AI_Evidence.pdf</b>.</p>")
     parts.append("<h1>9. Launch evidence</h1>" + md("""
@@ -157,7 +157,8 @@ See the full table in section 6.1. In short: no forms or user input (only fixed 
 4. Completed subjects are listed by name without descriptions.
 5. Internship has no dates (not provided).
 6. Free hosting may ignore some `.htaccess` headers; if so, the site still works but security headers must be re-checked.
-7. The 3D scene can be heavy on very old devices; a plain map is offered when it fails.
+7. The linked FilmSpace team repository is public and contains learning-level settings (DEBUG on, secret key in code, test database, committed venv); it is not deployed anywhere. Accepted by the owner and the team.
+8. The 3D scene can be heavy on very old devices; a plain map is offered when it fails.
 """) + todo('after deployment, replace the table values and attach screenshots.'))
     parts.append("<h1>10. Reflection</h1>" + todo('this text is a DRAFT built from the real events. Edit it into your own words (400-600 words) before submitting.') + md(read('08_REFLECTION.md')))
     parts.append("<h1>Appendix A. Deployment guide</h1>" + md(read('07_DEPLOYMENT.md').split('\n', 1)[1].replace('\n## ', '\n### ')))

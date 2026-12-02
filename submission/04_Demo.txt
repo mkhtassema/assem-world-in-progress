@@ -16,6 +16,7 @@ Known limitations:
 3. Previous high school and achievements are not shown (owner's decision).
 4. Completed subjects are listed by name only; the internship has no dates.
 5. The 3D scene may be heavy on very old devices; a plain list of rooms is shown when 3D fails.
-6. Free hosting may ignore some .htaccess security headers.
+6. The linked FilmSpace repository (a separate team project, not deployed) is public and contains learning-level settings: DEBUG on, a secret key in code, a test database and a committed venv. The owner and team accepted this.
+7. Free hosting may ignore some .htaccess security headers.
 
 No passwords, tokens or private data are included in this file.

@@ -82,7 +82,7 @@ Record in the table below. Do **not** record their full name if they do not want
 | Clickjacking / MIME | `X-Frame-Options: DENY`, `frame-ancestors 'none'`, `nosniff` | Pass locally; verify on host |
 | Directory listing | `Options -Indexes` | Set in `.htaccess` |
 | Source backup | Git repository + zip + `dist/` rebuildable | Owner to confirm (M-06) |
-| FilmSpace repository | Linked repository may contain `db.sqlite3`, `SECRET_KEY`, `DEBUG=True` | **Owner to check before the demo** |
+| FilmSpace repository | Linked repository may contain `db.sqlite3`, `SECRET_KEY`, `DEBUG=True` | **Checked on 2 Dec 2026, not changed (owner's decision, team members agree):** public repository `WebDeb-Project` contains `SECRET_KEY` in code, `DEBUG = True`, `ALLOWED_HOSTS = ['*']`, test databases with 3 users (1 with e-mail) and a committed `venv`. It is a student project that is not deployed anywhere. Recorded as a known limitation. |
 
 ## 5. Teacher checkpoints (to be filled in by the owner)
 The brief has five checkpoints with the teacher. Write, for each: date, what you showed, what the teacher said, what you changed.
