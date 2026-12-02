@@ -1,0 +1,23 @@
+:root {
+  --ivory: #F4F1EB; --charcoal: #20201E; --stone: #C8C1B5; --sage: #A7B0A1; --silver: #B9B9B4;
+  --bg: var(--ivory); --bg-deep: #E9E4DA; --ink: var(--charcoal); --ink-soft: #55534D; --rule: var(--stone);
+  --shadow: 0 30px 60px -35px rgb(70 58 38 / .45);
+  --serif: 'Instrument Serif', 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Manrope Variable', system-ui, sans-serif;
+  --mono: 'Space Mono', 'IBM Plex Mono', ui-monospace, monospace;
+  --display-weight: 400;
+  --gutter: clamp(1.25rem, 4.2vw, 4.5rem);
+  --header: 4.5rem;
+  --ease: cubic-bezier(.2, .7, .15, 1);
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  --bg: var(--charcoal); --bg-deep: #292926; --ink: #E6E3DC; --ink-soft: #B2B1AB; --rule: #4B4A45;
+  --stone: #6E6A62; --sage: #6C7565;
+  --shadow: 0 30px 60px -35px rgb(0 0 0 / .8);
+  color-scheme: dark;
+}
+/* Instrument Serif has no Cyrillic, so Russian and Kazakh headlines use Cormorant at a matching weight. */
+:root:lang(ru), :root:lang(kk) { --display-weight: 500; }
+/* Manrope lacks several Kazakh letters. Switching the whole family avoids mixed fonts inside a word. */
+:root:lang(kk) { --sans: 'Onest Variable', system-ui, sans-serif; }

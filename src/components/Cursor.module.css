@@ -1,0 +1,5 @@
+.cursor { position: fixed; top: 0; left: 0; z-index: 60; pointer-events: none; opacity: 0; transition: opacity .3s; }
+.cursor[data-on='true'] { opacity: 1; }
+.cursor i { position: absolute; width: 30px; height: 30px; margin: -15px; border: 1px solid var(--ink); border-radius: 50%; opacity: .5; transition: transform .25s var(--ease); }
+.cursor[data-over='true'] i, .cursor[data-label='true'] i { transform: scale(1.6); opacity: .8; }
+.cursor span { position: absolute; left: 32px; top: -14px; white-space: nowrap; background: var(--ink); color: var(--bg); font: .72rem var(--mono); padding: .35rem .7rem; }

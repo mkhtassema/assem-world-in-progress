@@ -1,0 +1,44 @@
+{
+  "name": "assem-world-in-progress",
+  "version": "1.0.0",
+  "description": "ASSEM: a personal museum website (React, TypeScript, Vite, Three.js). English, Russian and Kazakh.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc",
+    "test": "python3 tests/run_all.py"
+  },
+  "keywords": [
+    "portfolio",
+    "react",
+    "three.js",
+    "i18n"
+  ],
+  "author": "Assem",
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.0",
+    "@fontsource-variable/onest": "^5.3.1",
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource/instrument-serif": "^5.3.0",
+    "@fontsource/space-mono": "^5.3.0",
+    "@react-three/fiber": "^9.8.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.182.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "axe-core": "^4.14.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  },
+  "type": "module",
+  "private": true
+}

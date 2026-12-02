@@ -1,0 +1,20 @@
+.journey { padding: clamp(5rem, 12vh, 8rem) var(--gutter); min-height: 100svh; }
+.note { max-width: 28rem; }
+.filters { display: flex; flex-wrap: wrap; gap: .45rem; margin: 2rem 0 4rem; }
+.filters button { min-height: 2.75rem; padding: 0 1.05rem; background: none; border: 1px solid var(--rule); border-radius: 99px; color: var(--ink); font: 500 .85rem var(--sans); cursor: pointer; }
+.filters button:hover { border-color: var(--ink); }
+.filters button[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+/* A staircase: every entry moves one tread further along. */
+.stair { list-style: none; margin: 0; padding: 0; }
+.stair > li { --indent: calc(var(--step) * min(8vw, 45vw / var(--count))); margin-left: var(--indent); width: min(34rem, 100% - var(--indent)); border-top: .55rem solid var(--stone); padding: 1rem 0 3.5rem; animation: rise .6s var(--ease) both; animation-delay: calc(var(--step) * 60ms); }
+.stair > li:has([aria-expanded='true']) { border-image: none; border-top-color: var(--sage); }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+.meta { display: flex; justify-content: space-between; gap: 1rem; font: .75rem var(--mono); margin: 0 0 .9rem; }
+.stair h2 { font: var(--display-weight) clamp(1.8rem, 3vw, 2.8rem)/1.25 var(--serif); margin: 0 0 .4rem; }
+.place { margin: 0; }
+.toggle { display: inline-flex; gap: .8rem; align-items: center; min-height: 2.75rem; margin-top: .6rem; background: none; border: 0; padding: 0; color: var(--ink); font: 700 .86rem var(--sans); cursor: pointer; }
+.toggle i { font-style: normal; font-size: 1.3rem; }
+.body { animation: rise .4s var(--ease); }
+@media (max-width: 760px) { .stair > li { --indent: calc(var(--step) * 5vw); } }
+.points { margin: .8rem 0 0; padding-left: 1.1rem; display: grid; gap: .45rem; font-size: .95rem; }
+.points li { padding-left: .2rem; }

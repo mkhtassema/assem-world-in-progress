@@ -1,0 +1,14 @@
+.backdrop { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.backdrop i { position: absolute; border: 1px solid var(--rule); border-radius: 50%; width: 70vmin; height: 70vmin; right: -8vmin; top: 12vh; }
+.backdrop i:nth-child(2) { width: 48vmin; height: 48vmin; right: 3vmin; top: calc(12vh + 11vmin); }
+.backdrop i:nth-child(3) { width: 12vmin; height: 12vmin; right: 52vmin; top: 18vh; background: var(--sage); border: 0; }
+.backdrop span { position: absolute; right: 12vmin; top: calc(12vh + 17vmin); color: var(--stone); }
+.backdrop svg { width: 36vmin; height: 36vmin; }
+.wrap { padding: calc(var(--header) + 2rem) var(--gutter) 3rem; }
+.map { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 3rem 2rem; margin-top: 3rem; }
+.map li:nth-child(even) { transform: translateY(1.5rem); }
+.map a { display: grid; text-decoration: none; border-bottom: .6rem solid var(--stone); padding: 1rem 0; gap: .25rem; }
+.map a:hover { border-color: var(--sage); }
+.map span { font: .75rem var(--mono); }
+.map strong { font: var(--display-weight) 2.4rem/1.05 var(--serif); }
+.map em { font-style: normal; color: var(--ink-soft); }

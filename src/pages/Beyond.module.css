@@ -1,0 +1,26 @@
+.beyond { padding: clamp(5rem, 12vh, 8rem) var(--gutter); }
+.note { font: .78rem var(--mono); margin: 0 0 3rem; }
+.beyond ul { list-style: none; margin: 0; padding: 0; }
+.beyond li { border-top: 1px solid var(--rule); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: 3rem; align-items: center; }
+.beyond li:last-child { border-bottom: 1px solid var(--rule); }
+.beyond h2 { margin: 0; }
+.beyond h2 button { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.5rem); width: 100%; background: none; border: 0; color: var(--ink); text-align: left; cursor: pointer; padding: 1.6rem 0; font: var(--display-weight) clamp(2.1rem, 5.2vw, 5.4rem)/1.05 var(--serif); }
+.beyond li:nth-child(even) h2 button { padding-left: 7%; }
+.form { flex: none; width: clamp(2.6rem, 5vw, 4.6rem); aspect-ratio: 1; background: var(--stone); transition: transform .8s var(--ease), background-color .4s; }
+.form0 { border-radius: 50% 50% 0 0; } .form1 { clip-path: polygon(50% 0, 100% 100%, 0 100%); } .form2 { border-radius: 50%; background: radial-gradient(circle, transparent 36%, var(--stone) 37%); }
+.form3 { clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); } .form4 { border-radius: 100% 0 0 0; } .form5 { border-radius: 50%; }
+.beyond h2 button:hover .form { transform: rotate(45deg); }
+.open .form { transform: rotate(180deg); background-color: var(--sage); }
+.open .form2 { background: radial-gradient(circle, transparent 36%, var(--sage) 37%); }
+/* A closed ring looks the same at any angle. The small gap makes its turn visible. */
+.form2 { -webkit-mask: conic-gradient(transparent 0 55deg, #000 55deg); mask: conic-gradient(transparent 0 55deg, #000 55deg); }
+.panel { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .55s var(--ease), opacity .4s; }
+.panel > div { overflow: hidden; }
+.open .panel { grid-template-rows: 1fr; opacity: 1; }
+.panel p { margin: 0 0 1.2rem; }
+.prompt { font: var(--display-weight) 1.7rem/1.2 var(--serif); }
+.open .panel > div { padding-block: 1rem 0; }
+@media (max-width: 760px) { .beyond li { grid-template-columns: 1fr; } .beyond li:nth-child(even) h2 button { padding-left: 8%; } .open .panel > div { padding: 0 0 .8rem; } }
+
+.beyond h2 button > span:last-child { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
+@media (max-width: 380px) { .beyond h2 button { font-size: 1.75rem; gap: .8rem; } .form { width: 2rem; } }

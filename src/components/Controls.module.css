@@ -1,0 +1,8 @@
+.langs { display: flex; }
+.langs button { font: 400 0.75rem var(--mono); min-width: 2.4rem; height: 2.75rem; background: none; border: 0; color: var(--ink-soft); cursor: pointer; position: relative; }
+.langs button::after { content: ''; position: absolute; left: 30%; right: 30%; bottom: 0.55rem; height: 1px; background: var(--ink); transform: scaleX(0); transition: transform .3s var(--ease); }
+.langs button[aria-pressed='true'] { color: var(--ink); }
+.langs button[aria-pressed='true']::after { transform: scaleX(1); }
+.theme { width: 2.75rem; height: 2.75rem; display: grid; place-items: center; background: none; border: 0; color: var(--ink); cursor: pointer; }
+.theme svg { transition: transform .6s var(--ease); }
+.theme:hover svg { transform: rotate(180deg); }

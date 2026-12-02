@@ -1,0 +1,15 @@
+.connect { padding: clamp(6rem, 15vh, 11rem) var(--gutter); }
+.closing { font: var(--display-weight) clamp(2.7rem, 7.2vw, 7.6rem)/1.02 var(--serif); margin: 0 0 clamp(4rem, 11vh, 8rem); max-width: 12.5em; }
+.grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 3rem; }
+.small { margin: 0; max-width: 22rem; }
+.grid dl { margin: 0; }
+.grid dl > div { display: grid; grid-template-columns: minmax(8rem, 1fr) 2fr; gap: 1rem; align-items: center; border-top: 1px solid var(--ink); padding: 1.4rem 0; }
+.grid dt { font: var(--display-weight) 2rem/1.1 var(--serif); }
+.grid dd { margin: 0; display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+.address { font-size: 1.15rem; overflow-wrap: anywhere; }
+.status { font-size: .85rem; }
+@media (max-width: 760px) { .grid { grid-template-columns: 1fr; } .grid dl > div { grid-template-columns: 1fr; } }
+.privacy { margin-top: clamp(4rem, 10vh, 7rem); border-top: 1px solid var(--ink); padding-top: 1.4rem; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 3rem; }
+.privacy h2 { font: var(--display-weight) 2rem/1.1 var(--serif); margin: 0; }
+.privacy p { margin: 0; max-width: 40rem; font-size: .95rem; }
+@media (max-width: 760px) { .privacy { grid-template-columns: 1fr; gap: 1rem; } }

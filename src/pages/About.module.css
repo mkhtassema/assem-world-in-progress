@@ -1,0 +1,35 @@
+.chapter { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr) minmax(0, 1fr); gap: 2rem; padding: clamp(5rem, 13vh, 9rem) var(--gutter); }
+.chapter h2, .valuesHead h2 { font: var(--display-weight) clamp(2.2rem, 3.6vw, 3.6rem)/1 var(--serif); margin: 0; align-self: start; position: sticky; top: calc(var(--header) + 2rem); }
+.chapter p { max-width: 36rem; }
+.opening { font: var(--display-weight) clamp(1.9rem, 3.5vw, 3.4rem)/1.18 var(--serif); max-width: 20em !important; margin-top: 0; }
+.large { font-size: 1.3rem; margin-top: .4rem; }
+.philosophy { background: var(--ink); color: var(--bg); padding: clamp(5rem, 14vh, 10rem) var(--gutter); position: relative; overflow: hidden; }
+.philosophy::after { content: ''; position: absolute; width: 38vw; height: 38vw; right: -12vw; top: -9vw; border: 1px solid currentColor; border-radius: 50%; opacity: .3; }
+.philosophy h2 { font: .8rem var(--mono); margin: 0 0 2.5rem; }
+.philosophy blockquote { font: var(--display-weight) clamp(2.6rem, 6.8vw, 7rem)/1 var(--serif); margin: 0 0 2.5rem; max-width: 11.5em; }
+.philosophy p { margin-left: auto; max-width: 28rem; }
+.values { padding: clamp(5rem, 13vh, 9rem) var(--gutter); }
+.valuesHead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1.5rem; margin-bottom: 3.5rem; }
+.valuesHead h2 { position: static; }
+.valuesHead p { max-width: 24rem; margin: 0; color: var(--ink-soft); font-size: .9rem; }
+/* Each value sits one course higher than the last, like stones being laid. */
+.values ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .6rem; align-items: end; }
+.values li { background: var(--bg-deep); padding: 1.2rem 1rem; min-height: 14rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem; }
+.values li:nth-child(2) { min-height: 17rem; } .values li:nth-child(3) { min-height: 20rem; } .values li:nth-child(4) { min-height: 23rem; }
+.values li:nth-child(5) { min-height: 26rem; background: none; border: 1px dashed var(--ink-soft); }
+.values h3 { font: var(--display-weight) clamp(1.5rem, 1.9vw, 2.2rem)/1.05 var(--serif); margin: 0; overflow-wrap: anywhere; hyphens: auto; }
+.values li p { margin: 0; font-size: 1rem; line-height: 1.45; }
+.education { border-top: 1px solid var(--ink); padding-top: 1.2rem; margin-bottom: 3rem; }
+.education h3 { font: var(--display-weight) 2.3rem/1.15 var(--serif); margin: .5rem 0; }
+.period { font: .78rem var(--mono); margin: 0; }
+@media (max-width: 1000px) {
+  .values ul { grid-template-columns: 1fr; }
+  .values li, .values li:nth-child(n) { min-height: 0; width: 80%; }
+  .values li:nth-child(2) { margin-left: 5%; } .values li:nth-child(3) { margin-left: 10%; } .values li:nth-child(4) { margin-left: 15%; } .values li:nth-child(5) { margin-left: 20%; }
+}
+@media (max-width: 760px) { .chapter { grid-template-columns: 1fr; } .chapter h2 { position: static; } .philosophy p { margin-left: 15%; } }
+.subjects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 2.5rem; align-items: start; }
+@media (max-width: 760px) { .subjects { grid-template-columns: 1fr; } }
+.subjects h3 { margin: 0 0 .6rem; font-size: 1rem; }
+.subjects ul { list-style: none; margin: 0; padding: 0; }
+.subjects li { padding: .55rem 0; border-bottom: 1px solid var(--rule); }

@@ -1,0 +1,19 @@
+.hero { position: relative; min-height: 100svh; display: flex; align-items: flex-end; padding: calc(var(--header) + 2rem) var(--gutter) 8vh; }
+.hero::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(80deg, var(--bg) 18%, transparent 56%); pointer-events: none; }
+.heroText { max-width: min(46rem, 52%); }
+.title { font: var(--display-weight) clamp(3.2rem, 8.4vw, 9rem)/.92 var(--serif); letter-spacing: -.02em; margin: 0 0 1.5rem; overflow-wrap: break-word; hyphens: auto; }
+.lead { font-size: clamp(1.05rem, 1.35vw, 1.3rem); max-width: 31rem; margin: 0; }
+.next { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 2rem; padding: clamp(5rem, 12vh, 9rem) var(--gutter) calc(3rem + env(safe-area-inset-bottom)); background: var(--bg-deep); }
+.next a { text-decoration: none; }
+.next small { display: block; font: .75rem var(--mono); color: var(--ink-soft); }
+.next strong { font: var(--display-weight) clamp(2.8rem, 8vw, 7rem)/1 var(--serif); background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .5s var(--ease); }
+.next a:hover strong, .next a:focus-visible strong { background-size: 100% 1px; }
+.next .nextGo { display: flex; width: fit-content; margin-top: 1.5rem; }
+.nextAlt { font-weight: 700; font-size: .9rem; text-decoration: underline !important; text-underline-offset: .35em; padding: .8rem 0; }
+@media (max-aspect-ratio: 9/10) {
+  .hero { padding-bottom: 5vh; }
+  .hero::before { background: linear-gradient(to top, var(--bg) 34%, transparent 62%); }
+  .heroText { max-width: 100%; }
+  .title { font-size: clamp(2.9rem, 14vw, 6rem); }
+}
+@media (orientation: landscape) and (max-height: 520px) { .title { font-size: 3.2rem; } .lead { font-size: .95rem; } }
