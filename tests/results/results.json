@@ -1,0 +1,247 @@
+{
+ "meta": {
+  "date": "2026-12-02 17:52",
+  "target": "http://127.0.0.1:4190",
+  "engine": "Chromium (Playwright)",
+  "passed": 20,
+  "total": 21
+ },
+ "results": [
+  {
+   "id": "T-01",
+   "title": "Every page opens by direct URL with a unique, meaningful title (3 languages)",
+   "covers": [
+    "AC-09"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "27 page loads, each opened by direct URL",
+   "seconds": 22.4
+  },
+  {
+   "id": "T-02",
+   "title": "Unknown address shows a friendly 404 page with a way home",
+   "covers": [
+    "AC-10"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "",
+   "seconds": 2.8
+  },
+  {
+   "id": "T-03",
+   "title": "Language switching on every main page keeps the page, sets <html lang>, is remembered",
+   "covers": [
+    "AC-03",
+    "AC-04"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "language buttons on 8 pages; <html lang> en/ru/kk; choice kept after reload",
+   "seconds": 21.6
+  },
+  {
+   "id": "T-04",
+   "title": "Home page shows a short introduction and a clear language selector",
+   "covers": [
+    "AC-01",
+    "AC-02"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "intro and EN/RU/KZ selector visible without scrolling, also on the entrance screen",
+   "seconds": 3.1
+  },
+  {
+   "id": "T-05",
+   "title": "About page shows KBTU, major, years, completed and current subjects",
+   "covers": [
+    "AC-05"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "education, 21 completed and 6 current subjects present in all languages",
+   "seconds": 3.7
+  },
+  {
+   "id": "T-06",
+   "title": "Interests: every topic opens and shows its text",
+   "covers": [
+    "AC-06"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "4 topics open and show text in 3 languages",
+   "seconds": 4.8
+  },
+  {
+   "id": "T-07",
+   "title": "Projects: detail page, technologies, safe https repository link, Back works",
+   "covers": [
+    "AC-07"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "card -> detail -> repository link (https) -> browser Back",
+   "seconds": 6.9
+  },
+  {
+   "id": "T-08",
+   "title": "Contact: professional links are safe, privacy statement shown, no private data",
+   "covers": [
+    "AC-08"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "LinkedIn/GitHub open in a new tab with noopener noreferrer; privacy statement shown; no phone or e-mail",
+   "seconds": 2.9
+  },
+  {
+   "id": "T-09",
+   "title": "Keyboard-only use: skip link, reachable navigation, visible focus, Escape closes menu",
+   "covers": [
+    "AC-11"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "skip link first, all six rooms reachable, focus visible, menu works from the keyboard",
+   "seconds": 4.7
+  },
+  {
+   "id": "T-10",
+   "title": "Accessibility: axe-core finds no violations (colour contrast, names, landmarks, language)",
+   "covers": [
+    "AC-12"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "axe-core 4.x, 60 page states (2 themes x 3 languages x pages), 0 violations required",
+   "seconds": 90.9
+  },
+  {
+   "id": "T-11",
+   "title": "Graceful failure: without WebGL (or after context loss) every room is still reachable",
+   "covers": [
+    "AC-13"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "WebGL off -> map of rooms; WebGL context lost at run time -> map of rooms",
+   "seconds": 8.0
+  },
+  {
+   "id": "T-12",
+   "title": "Comfort: reduced-motion preference respected; theme choice persists",
+   "covers": [
+    "AC-14",
+    "AC-15"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "reduced-motion removes animations; theme toggle is remembered after reload",
+   "seconds": 3.8
+  },
+  {
+   "id": "T-13",
+   "title": "Responsive layout from 320 to 1920 px without horizontal scrolling; menu usable",
+   "covers": [
+    "AC-16"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "320, 375, 414, 768, 1024, 1920 px x 3 languages x 8 pages: no sideways scrolling; menu opens",
+   "seconds": 108.5
+  },
+  {
+   "id": "T-14",
+   "title": "Visitor privacy: no third-party requests, no cookies, only three preference keys stored",
+   "covers": [
+    "NFR-04"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "143 requests, all to the site itself; no cookies; storage keys: assem.lang, assem.theme, assem.entered",
+   "seconds": 14.6
+  },
+  {
+   "id": "T-15",
+   "title": "Security: strict Content-Security-Policy and headers; site works without violations",
+   "covers": [
+    "NFR-05"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "whole site incl. 3D scene runs with script-src self; no inline/eval scripts; headers from public/.htaccess",
+   "seconds": 23.5
+  },
+  {
+   "id": "T-16",
+   "title": "No private identifiers, grades, phone/e-mail or placeholder text anywhere in content",
+   "covers": [
+    "NFR-04"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "source content + 27 rendered pages scanned for phone, e-mail, ID numbers, grades, placeholders",
+   "seconds": 16.6
+  },
+  {
+   "id": "T-17",
+   "title": "Input validation: no forms (nothing to submit); hostile URL parameters are harmless",
+   "covers": [
+    "NFR-05"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "no form fields exist; hostile ?lang= and ?field= values are ignored and never executed",
+   "seconds": 5.4
+  },
+  {
+   "id": "T-18",
+   "title": "Three-language completeness: same structure everywhere, nothing left untranslated",
+   "covers": [
+    "AC-03",
+    "NFR-07"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "same lists/headings/links on every page in EN, RU, KZ; no untranslated sentences on About",
+   "seconds": 19.4
+  },
+  {
+   "id": "T-19",
+   "title": "Maintainability and performance: type-check clean, 0 known vulnerabilities, initial download within budget",
+   "covers": [
+    "NFR-06",
+    "NFR-07"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "initial download 113 kB gzip in 2 files (budget 150 kB); the 3D scene loads afterwards; lazy 3D chunk: ['World-DJ57EFM0.js']",
+   "seconds": 1.4
+  },
+  {
+   "id": "T-20",
+   "title": "Browser compatibility: Firefox/WebKit engines (when installed)",
+   "covers": [
+    "NFR-08"
+   ],
+   "status": "SKIP",
+   "problems": [],
+   "note": "NOT RUN: Firefox/WebKit are not installed in this environment (see docs/05_TEST_PLAN.md, manual test M-02)",
+   "seconds": 0.0
+  },
+  {
+   "id": "T-21",
+   "title": "Journey timeline filter shows the right entries",
+   "covers": [
+    "FR-07"
+   ],
+   "status": "PASS",
+   "problems": [],
+   "note": "filters All / Study / Internship / Project show 3, 1, 1, 1 entries in 3 languages",
+   "seconds": 4.7
+  }
+ ]
+}
