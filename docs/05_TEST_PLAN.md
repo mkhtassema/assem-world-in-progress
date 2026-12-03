@@ -63,7 +63,7 @@ Record in the table below. Do **not** record their full name if they do not want
 
 **M-04 Assistive technology.** Use only the keyboard for 5 minutes. If possible, try VoiceOver (Mac/iOS) or TalkBack (Android) or NVDA (Windows) on Home and About.
 
-**M-05 Public-site security check (after deployment).** Open the address with `https://`; check the padlock; `http://` should redirect to `https://` (enable "Force HTTPS" in InfinityFree if it does not); open browser developer tools > Network and confirm every request goes to your own domain; open `https://securityheaders.com` for your address (optional).
+**M-05 Public-site security check (after deployment).** Open the address with `https://`; check the padlock; `http://` should redirect to `https://` (the redirect is set in `.htaccess`); open browser developer tools > Network and confirm every request goes to your own domain; open `https://securityheaders.com` for your address (optional).
 
 **M-06 Backup check.** Source zip stored in two places (computer and e-mail or cloud); repository pushed; `dist/` can be rebuilt with `npm ci && npm run build`.
 

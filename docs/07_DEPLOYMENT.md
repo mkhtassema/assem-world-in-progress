@@ -6,7 +6,7 @@ Everything here must be done by Assem herself: the account, the passwords and th
 1. Open https://www.infinityfree.com and register (e-mail and password you choose).
 2. Create a hosting account. Choose a free subdomain, e.g. `yourstudentid.freedev.app` (the brief suggests StudentID plus the free domain; use what the brief says).
 3. Wait until the account is "Active" (a few minutes).
-4. In the control panel, open **SSL certificates** and install the free certificate for the domain; then use the option to **force HTTPS** if available (otherwise remove the `#` from the three optional redirect lines in `.htaccess`).
+4. In the control panel, open **SSL certificates** and install the free certificate for the domain; the redirect from `http` to `https` is already enabled by three lines in `.htaccess` (put `#` in front of them if the site ever loops).
 
 ## B. Build
     npm ci

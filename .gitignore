@@ -7,3 +7,7 @@ dist-preview
 __pycache__
 *.pyc
 submission/02_Source.zip
+
+site.zip
+site_https.zip
+_to_delete/

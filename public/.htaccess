@@ -5,16 +5,17 @@ Options -MultiViews -Indexes
 # Direct URLs such as /about or /projects/filmspace open the single-page app.
 <IfModule mod_rewrite.c>
   RewriteEngine On
+
+  # Send http:// visitors to https:// (enabled 2 Dec 2026). If the site loops or fails to open, put # in front of the next three lines.
+  RewriteCond %{HTTPS} off
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]
+
   RewriteRule ^index\.html$ - [L]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule . /index.html [L]
 </IfModule>
-
-# Optional: send http:// visitors to https://. Remove the leading # on the three lines if InfinityFree's "Force HTTPS" option is not available.
-# RewriteCond %{HTTPS} off
-# RewriteCond %{HTTP:X-Forwarded-Proto} !https
-# RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]
 
 # Security headers. If the site ever looks blank after a change, comment out the Content-Security-Policy line first.
 <IfModule mod_headers.c>
